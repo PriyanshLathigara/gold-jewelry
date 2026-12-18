@@ -1,0 +1,180 @@
+{
+  "skills": {
+    "accessibility-compliance": {
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "computedHash": "c8ad5b5f83e413bb69e7a7ad251662c91e27cdf7db7d104df68b11aab6d3c534",
+      "skillPath": "plugins/ui-design/skills/accessibility-compliance/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    },
+    "gsap-core": {
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "computedHash": "dfc8ba849fa8b81c8cc60964ee2a5fa8db4b2a2611801cf549a5b267b8284fa5",
+      "skillPath": "skills/gsap-core/SKILL.md",
+      "source": "greensock/gsap-skills",
+      "sourceType": "github"
+    },
+    "gsap-frameworks": {
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "computedHash": "25f2f1f85c3d7a6431623c50e894af58213cc96d4e6660564be80ca011b883f6",
+      "skillPath": "skills/gsap-frameworks/SKILL.md",
+      "source": "greensock/gsap-skills",
+      "sourceType": "github"
+    },
+    "gsap-performance": {
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "computedHash": "4dd4382cad329927a248fbe55c426901f2bf4f5c598db6ef5ec38c19861b829f",
+      "skillPath": "skills/gsap-performance/SKILL.md",
+      "source": "greensock/gsap-skills",
+      "sourceType": "github"
+    },
+    "gsap-plugins": {
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "computedHash": "328b52a98e9704c0349ba2cee23a6a92376c06b6b1fd3e60e5c20395b55e25e8",
+      "skillPath": "skills/gsap-plugins/SKILL.md",
+      "source": "greensock/gsap-skills",
+      "sourceType": "github"
+    },
+    "gsap-react": {
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "computedHash": "35fd08f2cbfc945f1a8cdd39e232882a19e27781a4043ee1bc71f65432f03389",
+      "skillPath": "skills/gsap-react/SKILL.md",
+      "source": "greensock/gsap-skills",
+      "sourceType": "github"
+    },
+    "gsap-scrolltrigger": {
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "computedHash": "c29c5a0fb1506a7f577fe68282eafc6df14b8d2b8ecd24f1f05836f5a0957b67",
+      "skillPath": "skills/gsap-scrolltrigger/SKILL.md",
+      "source": "greensock/gsap-skills",
+      "sourceType": "github"
+    },
+    "gsap-timeline": {
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "computedHash": "622140f48b7aa6bcf2f4d4c050b8fa20effa533688a1650854f5ffc1be169a0b",
+      "skillPath": "skills/gsap-timeline/SKILL.md",
+      "source": "greensock/gsap-skills",
+      "sourceType": "github"
+    },
+    "gsap-utils": {
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "computedHash": "d05b56284eea0118d481b8c673aff27cae66199282995bfe78315785f561002d",
+      "skillPath": "skills/gsap-utils/SKILL.md",
+      "source": "greensock/gsap-skills",
+      "sourceType": "github"
+    },
+    "interaction-design": {
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "computedHash": "584caf0ce8817a4b93ec9d253d3d36e67d2ea3d137764653652caba89002c47d",
+      "skillPath": "plugins/ui-design/skills/interaction-design/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    },
+    "responsive-design": {
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "computedHash": "3ff2c1acd7067b5fbd30dc370364054f7d470d26e288cf3d454fed457478cdc0",
+      "skillPath": "plugins/ui-design/skills/responsive-design/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    },
+    "tailwind-design-system": {
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "computedHash": "c807f0c9619e8c389879f55846c2e395956f1073ab6d01a93fbb30b340015ab1",
+      "skillPath": "plugins/frontend-mobile-development/skills/tailwind-design-system/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    },
+    "threejs": {
+      "commit": "03856a2a49c3b5ad33045117941e9681ce8800e8",
+      "computedHash": "66b6cfb502e655288048743ec716ef6d2a802be910d2c350d7dd89b3bf9cf6e0",
+      "skillPath": "skills/threejs/SKILL.md",
+      "source": "emiliodominguez/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-fundamentals": {
+      "commit": "03856a2a49c3b5ad33045117941e9681ce8800e8",
+      "computedHash": "eb51543960891e7c7b50aa131fc3d018706b0ce9c593c05f27e07a062fa9bcea",
+      "skillPath": "skills/threejs-fundamentals/SKILL.md",
+      "source": "emiliodominguez/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-lighting": {
+      "commit": "03856a2a49c3b5ad33045117941e9681ce8800e8",
+      "computedHash": "d0ad545a1c7b4e232a82142039eadcc9e278b093e6e5fd836d6a4a8ec58e74f6",
+      "skillPath": "skills/threejs-lighting/SKILL.md",
+      "source": "emiliodominguez/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-loaders": {
+      "commit": "03856a2a49c3b5ad33045117941e9681ce8800e8",
+      "computedHash": "393e976faf48ee7b35a2f3d495c1bb1a99dee456203f02abd93b6d71a12dada6",
+      "skillPath": "skills/threejs-loaders/SKILL.md",
+      "source": "emiliodominguez/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-materials": {
+      "commit": "03856a2a49c3b5ad33045117941e9681ce8800e8",
+      "computedHash": "4b8d853d03b25267b57210d7186e894551e9cb4c5eefe552605124fc32ba5c0b",
+      "skillPath": "skills/threejs-materials/SKILL.md",
+      "source": "emiliodominguez/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-performance": {
+      "commit": "03856a2a49c3b5ad33045117941e9681ce8800e8",
+      "computedHash": "78e0fe88cacd36a026d280fff82b171dae3d8486bbe81ec0993c179e4fb97fd4",
+      "skillPath": "skills/threejs-performance/SKILL.md",
+      "source": "emiliodominguez/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-react-three-fiber": {
+      "commit": "03856a2a49c3b5ad33045117941e9681ce8800e8",
+      "computedHash": "4390e38edc3f05f99c49f68940738bad181442c2460d1d049c229f5e55b06f54",
+      "skillPath": "skills/threejs-react-three-fiber/SKILL.md",
+      "source": "emiliodominguez/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-scroll": {
+      "commit": "03856a2a49c3b5ad33045117941e9681ce8800e8",
+      "computedHash": "6c379275e3f64d899fd384766dadd177b17a40cdcc2d4b1cb86dcb13a0fa3881",
+      "skillPath": "skills/threejs-scroll/SKILL.md",
+      "source": "emiliodominguez/threejs-skills",
+      "sourceType": "github"
+    },
+    "vercel-composition-patterns": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "b65525acaa709f7565aefd21d5def822cb4169cb1e78cd0e4fef630f084ff088",
+      "skillPath": "skills/composition-patterns/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "vercel-react-best-practices": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "5b2570ca07db182833ba721f0f2c4482370a91a2d4b494050c3388fb8efe6a05",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "visual-design-foundations": {
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "computedHash": "ca2bebbf7c248e5e32356bc074bc899285243c5a169782f4e163346b758fa1c9",
+      "skillPath": "plugins/ui-design/skills/visual-design-foundations/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "webapp-testing": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "48cd9a742a59250edec6db89cf081ef5465f365e2133f6d6c5e29c380b754b7d",
+      "skillPath": "skills/webapp-testing/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
